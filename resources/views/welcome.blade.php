@@ -19,5 +19,6 @@
         </li>
         @endforeach
     </ul>
+    <a href="/dvds/create">Create new DVD</a>
 </body>
 </html>
